@@ -16,8 +16,14 @@ household essentials, and daily-use products through an online shopping experien
 
 ## Modules Covered
 - Sign In Module
-- My Account Module
-- Home Page (Header & Footer)
+- My Account/User Profile Module, including:
+     - Account Information
+     - My Account
+     - Payment Modes
+     - Help and Support
+     - Offers and Discounts
+     - More Information     
+- Home Page (including Product Listing, Header and Footer)
 - Cart Module
 
 ## Test Artifacts
