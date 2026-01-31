@@ -46,4 +46,3 @@ for a real-world e-commerce application.
 ---
 
 **Author:** Hemanth R  
-**Role:** Manual Tester
