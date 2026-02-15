@@ -1,5 +1,7 @@
 # Manual Testing Project – JioMart Web Application
 
+🔗 Application URL: https://www.jiomart.com/
+
 ## Project Overview
 This project focuses on manual testing of the JioMart web application to validate
 its core functionalities, user interface, responsiveness, and content accuracy.
