@@ -36,9 +36,7 @@ household essentials, and daily-use products through an online shopping experien
 - Test Summary Report
 
 ## Tools Used
-- Manual Testing
 - MS Excel
-- GitHub
 
 ## Project Summary
 This project demonstrates practical knowledge of the manual testing lifecycle,
